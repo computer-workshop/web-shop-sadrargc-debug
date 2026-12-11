@@ -210,7 +210,11 @@ nav ul li a {
 }
 .special-offers h2{
 
+    text-align: center;
+    font-size: 35px;
+    color: var(--primary-color);
     margin:20px 0 20px;
+
 }
 .offer-card h3 {
     color: var(--primary-color);
@@ -249,6 +253,118 @@ nav ul li a {
     background-color: var(--secondary-color);
 }
 .offer-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.featured-products {
+    padding: 60px 50px;
+    background-color: var(--white-color);
+}
+.featured-products h2 {
+    color: var(--primary-color);
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+.product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    background-color: var(--background-color);
+    border-radius: var(--border-radius);
+
+    overflow: hidden;
+
+    padding-bottom: 25px;
+
+    transition: var(--transition);
+}
+.product-card img {
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+    display: block;
+}
+.product-card h3 {
+    color: var(--primary-color);
+    font-size: 20px;
+
+    margin: 20px 0 12px;
+}
+.product-card p {
+    color: var(--secondary-color);
+    font-size: 19px;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+.product-card a {
+    display: inline-block;
+
+    background-color: var(--primary-color);
+    color: var(--white-color);
+
+    text-decoration: none;
+
+    padding: 10px 24px;
+    border-radius: var(--border-radius);
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: var(--transition);
+}
+.product-card a:hover {
+    background-color: var(--secondary-color);
+}
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+.store-advantages {
+    padding: 60px 50px;
+    background-color: var(--background-color);
+}
+.store-advantages h2 {
+    color: var(--primary-color);
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+.advantages-list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+.advantage-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    background-color: var(--white-color);
+    border-radius: var(--border-radius);
+
+    padding: 30px 20px;
+
+    transition: var(--transition);
+}
+.advantage-card h3 {
+    color: var(--primary-color);
+    font-size: 20px;
+
+    margin-bottom: 12px;
+}
+.advantage-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
