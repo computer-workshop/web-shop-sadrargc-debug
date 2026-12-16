@@ -175,6 +175,7 @@ nav ul li a {
 }
 .category-card:hover {
     transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.20);
 }
 
 .category-card:hover h3 {
@@ -254,7 +255,7 @@ nav ul li a {
 }
 .offer-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.20);
 }
 .featured-products {
     padding: 60px 50px;
@@ -328,7 +329,7 @@ nav ul li a {
 }
 .product-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.20);
 }
 .store-advantages {
     padding: 60px 50px;
@@ -368,3 +369,71 @@ nav ul li a {
     transform: translateY(-8px);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
+footer {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+
+    background-color: var(--primary-color);
+    color: var(--white-color);
+
+    padding: 50px;
+}
+.footer-links h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.footer-links ul {
+    list-style: none;
+}
+.footer-links ul li a {
+    display: inline-block;
+
+    color: var(--white-color);
+    text-decoration: none;
+
+    font-size: 15px;
+
+    margin-bottom: 12px;
+
+    transition: var(--transition);
+}
+.footer-links ul li a:hover {
+    color: var(--accent-color);
+}
+.footer-logo h2 {
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+.footer-logo p {
+    font-size: 20px;
+}
+.footer-info p {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+.footer-info a {
+    display: inline-block;
+
+    color: var(--white-color);
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition: var(--transition);
+}
+.footer-info a:hover {
+    color: var(--accent-color);
+}
+.copyright {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 14px;
+
+    border-top: 1px solid gray;
+
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
