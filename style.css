@@ -777,7 +777,6 @@ footer {
     border-radius: var(--border-radius);
     transition: var(--transition);
 }
-
 .checkout-button:hover {
     background-color: var(--secondary-color);
 }
