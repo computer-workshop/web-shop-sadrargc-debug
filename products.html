@@ -7,11 +7,13 @@
 
     <link rel="stylesheet" href="style.css">
 
-    <link rel="icon" href="images/favicon.jpg" type="image.jpg">
+    <link rel="icon" href="images/favicon1.jpg" type="image.jpg">
 </head>
 <body>
     <header>
-        <a href="products.html">Products</a>
+        <div class="link">
+            <a href="products.html">Products</a>
+        </div>
     </header>
 
     <nav class="breadcrumb" aria-label="breadcrumb">
@@ -163,6 +165,143 @@
     </div>
 
 </section>
+
+<div class="product-modal">
+
+    <div class="modal-content">
+
+        <button class="modal-close">&times;</button>
+
+        <div class="modal-product-info">
+
+            <img
+                src="images/coffee-beans.jpg"
+                alt="House Blend Coffee"
+            >
+
+            <div class="modal-product-description">
+
+                <h2>House Blend</h2>
+
+                <p>
+                    House Blend is a carefully selected coffee
+                    with a rich aroma and a smooth, balanced flavor.
+                    Perfect for everyday coffee lovers.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="modal-purchase-info">
+
+            <h3>$20.00</h3>
+
+            <p class="stock-status">In Stock</p>
+
+            <div class="quantity-selector">
+
+                <label for="quantity">Quantity:</label>
+
+                <input
+                    type="number"
+                    id="quantity"
+                    value="1"
+                    min="1"
+                >
+
+            </div>
+
+            <button class="add-to-cart">
+                Add to Cart
+            </button>
+
+        </div>
+
+        <div class="product-specifications">
+
+            <h3>Product Specifications</h3>
+
+                <table>
+
+                <tr>
+                    <th>Product Type</th>
+                    <td>Coffee Beans</td>
+                </tr>
+
+                <tr>
+                    <th>Roast Level</th>
+                    <td>Medium</td>
+                </tr>
+
+                <tr>
+                    <th>Weight</th>
+                    <td>500g</td>
+                </tr>
+
+                <tr>
+                    <th>Origin</th>
+                    <td>Brazil</td>
+                </tr>
+
+            </table>
+
+        <div>
+
+        <div class="related-products">
+
+            <h3>Related Products</h3>
+
+            <div class="related-products-grid">
+
+                <article class="related-product-card">
+
+                    <img
+                        src="images/noire-dark-roast.jpg"
+                        alt="Noire Dark Roast"
+                    >
+
+                    <h4>Noire Dark Roast</h4>
+
+                    <p>$18.00</p>
+
+                </article>
+
+
+                <article class="related-product-card">
+
+                    <img
+                        src="images/signature-espresso.jpg"
+                        alt="Signature Espresso"
+                    >
+
+                    <h4>Signature Espresso</h4>
+
+                    <p>$22.00</p>
+
+                </article>
+
+
+                <article class="related-product-card">
+
+                    <img
+                        src="images/classic-blend.jpg"
+                        alt="Classic Blend"
+                    >
+
+                    <h4>Classic Blend</h4>
+
+                    <p>$15.00</p>
+
+                </article>
+
+        </div>
+
+</div>
+
+    </div>
+
+</div>
 
 
     
