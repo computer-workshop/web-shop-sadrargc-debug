@@ -852,6 +852,38 @@ footer {
 .place-order-button:hover {
     background-color: var(--secondary-color);
 }
+.success-section {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 20px;
+    background-color: var(--background-color);
+    text-align: center;
+}
+.success-section h1 {
+    color: var(--primary-color);
+    font-size: 32px;
+}
+.success-section p {
+    color: var(--text-color);
+    font-size: 18px;
+}
+.back-to-home {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+}
+.back-to-home:hover {
+    background-color: var(--secondary-color);
+}
+
 
 
 
