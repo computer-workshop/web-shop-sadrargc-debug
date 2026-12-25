@@ -131,3 +131,51 @@ document.addEventListener("keydown", function(event) {
     }
 
 });
+
+const searchInput = document.getElementById("product-search");
+
+const productCards = document.querySelectorAll(".product-card");
+
+let selectedCategory = "all";
+
+function filterProducts() {
+
+    const searchValue = searchInput.value.toLowerCase();
+
+    for (let i = 0; i < productCards.length; i++) {
+
+        const productName = productCards[i].dataset.name.toLowerCase();
+
+        const productCategory = productCards[i].dataset.category;
+
+        const matchesSearch = productName.includes(searchValue);
+
+        const matchesCategory =
+            selectedCategory === "all" ||
+            productCategory === selectedCategory;
+
+        if (matchesSearch && matchesCategory) {
+            productCards[i].style.display = "";
+        }
+        else {
+            productCards[i].style.display = "none";
+        }
+    }
+}
+
+searchInput.addEventListener("input", function() {
+    filterProducts();
+});
+
+const categoryButtons = document.querySelectorAll(".category-filters button");
+
+for (let i = 0; i < categoryButtons.length; i++) {
+
+    categoryButtons[i].addEventListener("click", function() {
+
+        selectedCategory = this.dataset.category;
+
+        filterProducts();
+
+    });
+}
