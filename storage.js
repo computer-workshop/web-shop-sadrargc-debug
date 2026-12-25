@@ -21,3 +21,5 @@ function updateCartCount() {
         cartCount.textContent = count;
     }
 }
+
+document.addEventListener("DOMContentLoaded", updateCartCount);
